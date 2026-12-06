@@ -1,6 +1,8 @@
 # money-in-politics
 
-A free, public resource showing what members of Congress own and trade in stocks. Every number links back to the official filing it came from.
+Part of [Show the Receipts](https://github.com/show-the-receipts). A free, public resource showing what members of Congress own and trade in stocks. Every number links back to the official filing it came from.
+
+**Dashboard:** https://show-the-receipts.github.io/money-in-politics/ (who trades most, who files late, trades in companies on watch lists, and a search of every trade).
 
 Version 1 covers the stock holdings and trades of members of Congress. FEC campaign contributions and Senate lobbying data come later, linked by each member's bioguide ID.
 
@@ -75,6 +77,21 @@ The same script flags information each filer was required to give but didn't, or
 | `impossible_trade_date` | Trade dated after the report was received, or outside 2012–today |
 
 A blank owner column is **not** flagged, because on the House form a blank owner means the member's own asset. Column K (a spouse or dependent-child transaction over $1,000,000) is a permitted way to report an amount, so it isn't flagged either. On e-filed reports, a transaction type counts as missing only when the field itself is empty, so a parser miss isn't blamed on the filer.
+
+## Dashboard (`docs/`)
+
+A static page served by GitHub Pages from the `docs/` folder. To refresh it after adding transcribed rows:
+
+```bash
+python3 scripts/compliance.py data/processed
+python3 scripts/build_site_data.py data/processed money-in-politics/data/tags docs/data
+```
+
+`build_site_data.py` writes `docs/data/`: `trades.csv` (one row per trade, e-filed and scanned, with timeliness), `members.csv`, `filings.csv` (with the Clerk's PDF link), `tag_lists.csv`, `tag_hits.csv` and `summary.json`.
+
+- Value is shown as the sum of each trade's reported range. Open-ended ranges ("over $1,000,000", column K) count at their low end.
+- Watch-list matches use the U.S. ticker only. A trade in the listed parent of a tagged subsidiary is a `parent` match, kept separate from `direct` matches. Most paper filings have no ticker, so they aren't matched yet.
+- To preview locally: `cd docs && python3 -m http.server`, then open http://localhost:8000.
 
 ## Data sources
 

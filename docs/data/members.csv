@@ -1,0 +1,261 @@
+m,name,party,state,district,chamber,is_current
+A000055,Robert B. Aderholt,Republican,AL,4,House,True
+B001257,Gus M. Bilirakis,Republican,FL,12,House,True
+B001260,Vern Buchanan,Republican,FL,16,House,True
+C001066,Kathy Castor,Democrat,FL,14,House,True
+C001080,Judy Chu,Democrat,CA,28,House,True
+C001068,Steve Cohen,Democrat,TN,9,House,True
+C001069,Joe Courtney,Democrat,CT,2,House,True
+D000616,Scott DesJarlais,Republican,TN,4,House,True
+D000600,Mario Diaz-Balart,Republican,FL,26,House,True
+D000399,Lloyd Doggett,Democrat,TX,37,House,True
+F000459,"Charles J. ""Chuck"" Fleischmann",Republican,TN,3,House,True
+F000450,Virginia Foxx,Republican,NC,5,House,True
+G000559,John Garamendi,Democrat,CA,8,House,True
+H001047,James A. Himes,Democrat,CT,4,House,True
+J000289,Jim Jordan,Republican,OH,4,House,True
+K000009,Marcy Kaptur,Democrat,OH,9,House,True
+K000375,William R. Keating,Democrat,MA,9,House,True
+K000376,Mike Kelly,Republican,PA,16,House,True
+L000560,Rick Larsen,Democrat,WA,2,House,True
+L000557,John B. Larson,Democrat,CT,1,House,True
+L000566,Robert E. Latta,Republican,OH,5,House,True
+L000397,Zoe Lofgren,Democrat,CA,18,House,True
+L000562,Stephen F. Lynch,Democrat,MA,8,House,True
+M001163,Doris O. Matsui,Democrat,CA,7,House,True
+M001157,Michael T. McCaul,Republican,TX,10,House,True
+N000147,Eleanor Holmes Norton,Democrat,DC,0,House,True
+P000034,"Frank Pallone, Jr.",Democrat,NJ,6,House,True
+P000197,Nancy Pelosi,Democrat,CA,11,House,True
+P000597,Chellie Pingree,Democrat,ME,1,House,True
+R000395,Harold Rogers,Republican,KY,5,House,True
+S001150,Adam B. Schiff,Democrat,CA,,Senate,True
+S001189,Austin Scott,Republican,GA,8,House,True
+S000185,"Robert C. ""Bobby"" Scott",Democrat,VA,3,House,True
+S001185,Terri A. Sewell,Democrat,AL,7,House,True
+S000344,Brad Sherman,Democrat,CA,32,House,True
+S001148,Michael K. Simpson,Republican,ID,2,House,True
+S000510,Adam Smith,Democrat,WA,9,House,True
+S001172,Adrian Smith,Republican,NE,3,House,True
+S001156,Linda T. Sánchez,Democrat,CA,38,House,True
+W000798,Tim Walberg,Republican,MI,5,House,True
+W000797,Debbie Wasserman Schultz,Democrat,FL,25,House,True
+W000806,Daniel Webster,Republican,FL,11,House,True
+W000800,Peter Welch,Democrat,VT,,Senate,True
+W000804,Robert J. Wittman,Republican,VA,1,House,True
+W000809,Steve Womack,Republican,AR,3,House,True
+D000617,Suzan K. DelBene,Democrat,WA,1,House,True
+M001184,Thomas Massie,Republican,KY,4,House,True
+P000608,Scott H. Peters,Democrat,CA,50,House,True
+F000462,Lois Frankel,Democrat,FL,22,House,True
+W000812,Ann Wagner,Republican,MO,2,House,True
+M001188,Grace Meng,Democrat,NY,6,House,True
+J000294,Hakeem S. Jeffries,Democrat,NY,8,House,True
+J000295,David P. Joyce,Republican,OH,14,House,True
+W000816,Roger Williams,Republican,TX,25,House,True
+P000607,Mark Pocan,Democrat,WI,2,House,True
+C001101,Katherine M. Clark,Democrat,MA,5,House,True
+N000188,Donald Norcross,Democrat,NJ,1,House,True
+H001072,J. French Hill,Republican,AR,2,House,True
+W000821,Bruce Westerman,Republican,AR,4,House,True
+G000574,Ruben Gallego,Democrat,AZ,,Senate,True
+C001103,"Earl L. ""Buddy"" Carter",Republican,GA,1,House,True
+A000372,Rick W. Allen,Republican,GA,12,House,True
+M001196,Seth Moulton,Democrat,MA,6,House,True
+D000624,Debbie Dingell,Democrat,MI,6,House,True
+R000603,David Rouzer,Republican,NC,7,House,True
+B001291,Brian Babin,Republican,TX,36,House,True
+B001292,"Donald S. Beyer, Jr.",Democrat,VA,8,House,True
+N000189,Dan Newhouse,Republican,WA,4,House,True
+G000576,Glenn Grothman,Republican,WI,6,House,True
+L000585,Darin LaHood,Republican,IL,16,House,True
+D000626,Warren Davidson,Republican,OH,8,House,True
+C001108,James Comer,Republican,KY,1,House,True
+E000296,Dwight Evans,Democrat,PA,3,House,True
+S001190,Bradley Scott Schneider,Democrat,IL,10,House,True
+K000389,Ro Khanna,Democrat,CA,17,House,True
+B001300,Nanette Diaz Barragán,Democrat,CA,44,House,True
+D000628,Neal P. Dunn,Republican,FL,2,House,True
+R000609,John H. Rutherford,Republican,FL,5,House,True
+M001199,Brian J. Mast,Republican,FL,21,House,True
+K000391,Raja Krishnamoorthi,Democrat,IL,8,House,True
+B001299,Jim Banks,Republican,IN,,Senate,True
+M001198,Roger Marshall,Republican,KS,,Senate,True
+R000606,Jamie Raskin,Democrat,MD,8,House,True
+G000583,Josh Gottheimer,Democrat,NJ,5,House,True
+S001199,Lloyd Smucker,Republican,PA,11,House,True
+K000392,David Kustoff,Republican,TN,8,House,True
+G000581,Vicente Gonzalez,Democrat,TX,34,House,True
+A000375,Jodey C. Arrington,Republican,TX,19,House,True
+J000298,Pramila Jayapal,Democrat,WA,7,House,True
+E000298,Ron Estes,Republican,KS,4,House,True
+C001114,John R. Curtis,Republican,UT,,Senate,True
+H001082,Kevin Hern,Republican,OK,1,House,True
+M001206,Joseph D. Morelle,Democrat,NY,25,House,True
+S001205,Mary Gay Scanlon,Democrat,PA,5,House,True
+C001055,Ed Case,Democrat,HI,1,House,True
+S001211,Greg Stanton,Democrat,AZ,4,House,True
+S001214,W. Gregory Steube,Republican,FL,17,House,True
+F000469,Russ Fulcher,Republican,ID,1,House,True
+C001117,Sean Casten,Democrat,IL,6,House,True
+T000482,Lori Trahan,Democrat,MA,3,House,True
+S001212,Pete Stauber,Republican,MN,8,House,True
+G000591,Michael Guest,Republican,MS,3,House,True
+L000590,Susie Lee,Democrat,NV,3,House,True
+M001204,Daniel Meuser,Republican,PA,9,House,True
+R000610,Guy Reschenthaler,Republican,PA,14,House,True
+T000480,William R. Timmons IV,Republican,SC,4,House,True
+B001309,Tim Burchett,Republican,TN,2,House,True
+R000612,John W. Rose,Republican,TN,6,House,True
+C001120,Dan Crenshaw,Republican,TX,2,House,True
+G000589,Lance Gooden,Republican,TX,5,House,True
+F000468,Lizzie Fletcher,Democrat,TX,7,House,True
+R000614,Chip Roy,Republican,TX,21,House,True
+S001216,Kim Schrier,Democrat,WA,8,House,True
+M001205,Carol D. Miller,Republican,WV,1,House,True
+M001210,Gregory F. Murphy,Republican,NC,3,House,True
+I000056,Darrell Issa,Republican,CA,48,House,True
+S000250,Pete Sessions,Republican,TX,17,House,True
+M001212,Barry Moore,Republican,AL,1,House,True
+J000305,Sara Jacobs,Democrat,CA,51,House,True
+F000472,Scott Franklin,Republican,FL,18,House,True
+D000032,Byron Donalds,Republican,FL,19,House,True
+S000168,Maria Elvira Salazar,Republican,FL,27,House,True
+H001091,Ashley Hinson,Republican,IA,2,House,True
+S000929,Victoria Spartz,Republican,IN,5,House,True
+M000871,Tracey Mann,Republican,KS,1,House,True
+A000148,Jake Auchincloss,Democrat,MA,4,House,True
+M001136,Lisa C. McClain,Republican,MI,9,House,True
+R000305,Deborah K. Ross,Democrat,NC,2,House,True
+L000273,Teresa Leger Fernandez,Democrat,NM,3,House,True
+G000597,Andrew R. Garbarino,Republican,NY,2,House,True
+M000317,Nicole Malliotakis,Republican,NY,11,House,True
+T000486,Ritchie Torres,Democrat,NY,15,House,True
+B000740,Stephanie I. Bice,Republican,OK,5,House,True
+B000668,Cliff Bentz,Republican,OR,2,House,True
+H001086,Diana Harshbarger,Republican,TN,1,House,True
+F000246,Pat Fallon,Republican,TX,4,House,True
+P000048,August Pfluger,Republican,TX,11,House,True
+M001213,Blake D. Moore,Republican,UT,1,House,True
+L000595,Julia Letlow,Republican,LA,5,House,True
+F000474,Mike Flood,Republican,NE,1,House,True
+R000579,Patrick Ryan,Democrat,NY,18,House,True
+Y000067,Rudy Yakym III,Republican,IN,2,House,True
+L000596,Anna Paulina Luna,Republican,FL,13,House,True
+L000597,Laurel M. Lee,Republican,FL,15,House,True
+M001217,Jared Moskowitz,Democrat,FL,23,House,True
+M001218,Richard McCormick,Republican,GA,7,House,True
+C001129,Mike Collins,Republican,GA,10,House,True
+J000309,Jonathan L. Jackson,Democrat,IL,1,House,True
+M001220,Morgan McGarvey,Democrat,KY,3,House,True
+J000307,John James,Republican,MI,10,House,True
+T000488,Shri Thanedar,Democrat,MI,13,House,True
+A000379,Mark Alford,Republican,MO,4,House,True
+K000398,"Thomas H. Kean, Jr.",Republican,NJ,7,House,True
+G000599,Daniel S. Goldman,Democrat,NY,10,House,True
+L000601,Greg Landsman,Democrat,OH,1,House,True
+M001222,Max L. Miller,Republican,OH,7,House,True
+H001094,Val T. Hoyle,Democrat,OR,4,House,True
+M001223,Seth Magaziner,Democrat,RI,2,House,True
+M001227,Jennifer L. McClellan,Democrat,VA,4,House,True
+S001201,Thomas R. Suozzi,Democrat,NY,3,House,True
+F000480,Vince Fong,Republican,CA,20,House,True
+R000619,Michael A. Rulli,Republican,OH,6,House,True
+W000829,Tony Wied,Republican,WI,8,House,True
+F000110,Cleo Fields,Democrat,LA,6,House,True
+C001123,"Gilbert Ray Cisneros, Jr.",Democrat,CA,31,House,True
+B001323,Nicholas J. Begich III,Republican,AK,0,House,True
+L000607,Sam T. Liccardo,Democrat,CA,16,House,True
+W000830,George Whitesides,Democrat,CA,27,House,True
+F000483,Laura Friedman,Democrat,CA,30,House,True
+T000491,Derek Tran,Democrat,CA,45,House,True
+M001241,Dave Min,Democrat,CA,47,House,True
+S001229,Jefferson Shreve,Republican,IN,6,House,True
+M001232,April McClain Delaney,Democrat,MD,6,House,True
+M001234,Kelly Morrison,Democrat,MN,3,House,True
+K000405,Brad Knott,Republican,NC,13,House,True
+M001236,Tim Moore,Republican,NC,14,House,True
+T000490,David J. Taylor,Republican,OH,2,House,True
+B001327,"Robert P. Bresnahan, Jr.",Republican,PA,8,House,True
+B001325,Sheri Biggs,Republican,SC,3,House,True
+G000603,Brandon Gill,Republican,TX,26,House,True
+J000310,Julie Johnson,Democrat,TX,32,House,True
+K000403,Mike Kennedy,Republican,UT,3,House,True
+M001239,John J. McGuire III,Republican,VA,5,House,True
+R000621,Emily Randall,Democrat,WA,6,House,True
+V000139,Matt Van Epps,Republican,TN,7,House,True
+M001245,Christian D. Menefee,Democrat,TX,18,House,True
+A000367,Justin Amash,Libertarian,MI,3,House,False
+C001049,Wm. Lacy Clay,Democrat,MO,1,House,False
+C001062,K. Michael Conaway,Republican,TX,11,House,False
+D000598,Susan A. Davis,Democrat,CA,53,House,False
+F000461,Bill Flores,Republican,TX,17,House,False
+M001158,Kenny Marchant,Republican,TX,24,House,False
+R000582,David P. Roe,Republican,TN,1,House,False
+V000108,Peter J. Visclosky,Democrat,IN,1,House,False
+Y000065,Ted S. Yoho,Republican,FL,3,House,False
+B001284,Susan W. Brooks,Republican,IN,5,House,False
+K000379,Joseph P. Kennedy III,Democrat,MA,4,House,False
+H001065,George Holding,Republican,NC,2,House,False
+R000607,Francis Rooney,Republican,FL,19,House,False
+G000584,Greg Gianforte,Republican,MT,0,House,False
+C001124,TJ Cox,Democrat,CA,21,House,False
+R000616,Harley Rouda,Democrat,CA,48,House,False
+S001206,Donna E. Shalala,Democrat,FL,27,House,False
+M001200,A. Donald McEachin,Democrat,VA,4,House,False
+B001274,Mo Brooks,Republican,AL,5,House,False
+G000563,Bob Gibbs,Republican,OH,7,House,False
+K000378,Adam Kinzinger,Republican,IL,16,House,False
+L000559,James R. Langevin,Democrat,RI,2,House,False
+L000576,Billy Long,Republican,MO,7,House,False
+M000087,Carolyn B. Maloney,Democrat,NY,12,House,False
+M001180,David B. McKinley,Republican,WV,1,House,False
+P000593,Ed Perlmutter,Democrat,CO,7,House,False
+P000523,David E. Price,Democrat,NC,4,House,False
+S001180,Kurt Schrader,Democrat,OR,5,House,False
+U000031,Fred Upton,Republican,MI,6,House,False
+Y000062,John A. Yarmuth,Democrat,KY,3,House,False
+L000579,Alan S. Lowenthal,Democrat,CA,47,House,False
+B001286,Cheri Bustos,Democrat,IL,17,House,False
+M001185,Sean Patrick Maloney,Democrat,NY,18,House,False
+R000597,Tom Rice,Republican,SC,7,House,False
+O000171,Tom O’Halleran,Democrat,AZ,1,House,False
+H001074,Trey Hollingsworth,Republican,IN,9,House,False
+S001204,Michael F. Q. San Nicolas,Democrat,GU,0,House,False
+A000378,Cynthia Axne,Democrat,IA,3,House,False
+M001203,Tom Malinowski,Democrat,NJ,7,House,False
+G000588,Anthony Gonzalez,Republican,OH,16,House,False
+T000479,Van Taylor,Republican,TX,3,House,False
+L000591,Elaine G. Luria,Democrat,VA,2,House,False
+J000020,Chris Jacobs,Republican,NY,27,House,False
+N000192,Marie Newman,Democrat,IL,3,House,False
+M001186,Peter Meijer,Republican,MI,3,House,False
+C001104,Madison Cawthorn,Republican,NC,11,House,False
+H001038,Brian Higgins,Democrat,NY,26,House,False
+B001297,Ken Buck,Republican,CO,4,House,False
+G000579,Mike Gallagher,Republican,WI,8,House,False
+P000096,"Bill Pascrell, Jr.",Democrat,NJ,9,House,False
+G000578,Matt Gaetz,Republican,FL,1,House,False
+B000574,Earl Blumenauer,Democrat,OR,3,House,False
+B001275,Larry Bucshon,Republican,IN,8,House,False
+B001248,Michael C. Burgess,Republican,TX,26,House,False
+D000615,Jeff Duncan,Republican,SC,3,House,False
+L000564,Doug Lamborn,Republican,CO,5,House,False
+M001156,Patrick T. McHenry,Republican,NC,10,House,False
+M001159,Cathy McMorris Rodgers,Republican,WA,5,House,False
+G000577,Garret Graves,Republican,LA,6,House,False
+L000589,Debbie Lesko,Republican,AZ,8,House,False
+T000483,David J. Trone,Democrat,MD,6,House,False
+P000616,Dean Phillips,Democrat,MN,3,House,False
+S001209,Abigail Davis Spanberger,Democrat,VA,7,House,False
+B001311,Dan Bishop,Republican,NC,8,House,False
+G000061,Mike Garcia,Republican,CA,27,House,False
+M001135,Kathy E. Manning,Democrat,NC,6,House,False
+J000308,Jeff Jackson,Democrat,NC,14,House,False
+W000828,Brandon Williams,Republican,NY,22,House,False
+W000823,Michael Waltz,Republican,FL,6,House,False
+G000551,Raúl M. Grijalva,Democrat,AZ,7,House,False
+C001078,Gerald E. Connolly,Democrat,VA,11,House,False
+G000590,Mark E. Green,Republican,TN,7,House,False
+S001207,Mikie Sherrill,Democrat,NJ,11,House,False
+G000596,Marjorie Taylor Greene,Republican,GA,14,House,False

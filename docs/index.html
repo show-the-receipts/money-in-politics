@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show the Receipts · Money in Politics</title>
+<meta name="description" content="Every stock trade House members disclosed in 2020–2026, who filed late, and trades in companies on human-rights watch lists. Free and open source.">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.mp-hero { background: linear-gradient(120deg, #0B6E4F 0%, #00A6A6 35%, #3A86FF 70%, #7B2CBF 100%); color: #fff; border-radius: var(--cds-radius); padding: clamp(26px, 5vw, 48px) clamp(20px, 5vw, 44px); }
+.mp-kicker { margin: 0 0 8px; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; opacity: .92; }
+.mp-hero h1 { margin: 0 0 10px; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.05; }
+.mp-hero p { margin: 0; max-width: 62ch; font-size: clamp(1rem, 2vw, 1.15rem); }
+.mp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-top: 18px; }
+.mp-stat { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 14px 18px; border-top: 6px solid var(--c, #00A6A6); }
+.mp-stat b { display: block; font-size: 1.7rem; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.mp-stat span { font-size: .88rem; color: var(--color-fg-muted); }
+.mp-sec { margin-top: 34px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: clamp(16px, 3vw, 26px); }
+.mp-sec h2 { margin: 0 0 4px; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 1.7rem; }
+.mp-sec > p.mp-lede { margin: 0 0 14px; color: var(--color-fg-muted); max-width: 75ch; }
+.mp-controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 10px 0 16px; font-size: .9rem; }
+.mp-controls label { display: flex; gap: 6px; align-items: center; color: var(--color-fg-muted); }
+select, input[type=search] { font: inherit; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--cds-border); background: var(--color-bg); color: var(--color-fg); }
+input[type=search] { min-width: min(100%, 340px); }
+.mp-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.mp-chip { font: inherit; font-size: .88rem; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--c); background: transparent; color: var(--color-fg); cursor: pointer; }
+.mp-chip[aria-pressed="true"] { background: var(--c); color: #fff; }
+.mp-bars { display: flex; flex-direction: column; gap: 5px; }
+.mp-row { display: grid; grid-template-columns: minmax(120px, 230px) 1fr; gap: 10px; align-items: center; font-size: .88rem; }
+.mp-row .mp-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mp-row button.mp-name { all: unset; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mp-row button.mp-name:hover, .mp-row button.mp-name:focus-visible { text-decoration: underline; }
+.mp-track { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.mp-bar { height: 18px; border-radius: 0 6px 6px 0; min-width: 2px; display: flex; overflow: hidden; }
+.mp-bar i { display: block; height: 100%; }
+.mp-val { font-variant-numeric: tabular-nums; color: var(--color-fg-muted); white-space: nowrap; font-size: .82rem; }
+.mp-table td:first-child { white-space: nowrap; }
+@media (max-width: 640px) {
+  .mp-row { grid-template-columns: 1fr; gap: 2px; margin-bottom: 6px; }
+  .mp-track { flex-wrap: wrap; row-gap: 2px; }
+  .mp-val { white-space: normal; }
+  .str-bar nav { gap: 6px 12px; }
+}
+.mp-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: .82rem; color: var(--color-fg-muted); margin: 0 0 10px; }
+.mp-legend span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 3px; background: var(--c); margin-right: 5px; vertical-align: -1px; }
+.mp-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 26px; }
+.mp-two h3 { margin: 0 0 8px; font-size: 1rem; }
+.mp-note { font-size: .82rem; color: var(--color-fg-muted); margin: 12px 0 0; }
+.mp-table-wrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: 10px; max-height: 560px; overflow-y: auto; }
+table.mp-table { border-collapse: collapse; width: 100%; font-size: .84rem; }
+.mp-table th, .mp-table td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.mp-table th { position: sticky; top: 0; background: var(--color-panel); font-weight: 600; z-index: 1; }
+.mp-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mp-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .76rem; font-weight: 600; color: #fff; background: var(--c); white-space: nowrap; }
+.mp-empty { color: var(--color-fg-muted); font-style: italic; padding: 12px 0; }
+details.mp-more { margin-top: 14px; }
+details.mp-more summary { cursor: pointer; font-weight: 600; color: #7B2CBF; }
+.mp-notice { border-left: 6px solid #F57C00; background: color-mix(in srgb, #F57C00 9%, var(--color-panel)); padding: 14px 18px; border-radius: 10px; font-size: .9rem; }
+.mp-notice ul { margin: 6px 0 0; padding-left: 20px; }
+.mp-dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; margin: 14px 0; }
+.mp-dl a { display: block; padding: 10px 14px; border: 1px solid var(--color-border-line); border-radius: 10px; text-decoration: none; color: var(--color-fg); }
+.mp-dl a b { color: #00A6A6; }
+.mp-dl a span { display: block; font-size: .8rem; color: var(--color-fg-muted); }
+</style>
+</head>
+<body>
+<div class="str-wrap">
+<header class="str-bar"><a class="str-brand" href="https://show-the-receipts.github.io/federal-cuts/">Show the Receipts</a><nav><a href="https://show-the-receipts.github.io/federal-cuts/">Home</a><a href="#trades">Who trades</a><a href="#late">Late filers</a><a href="#tags">Watch lists</a><a href="#search">Search</a><a href="#data">Data</a><a href="https://github.com/show-the-receipts/money-in-politics">GitHub</a></nav></header>
+
+<section class="mp-hero">
+  <p class="mp-kicker">Money in Politics · U.S. House of Representatives</p>
+  <h1>What Congress trades</h1>
+  <p>Every stock trade that members of the House reported on their periodic transaction reports (PTRs) filed from 2020 to today, including the paper filings that other trackers skip. Every row links back to the filing it came from.</p>
+</section>
+
+<div class="mp-stats" id="stats">
+  <div class="mp-stat" style="--c:#00A6A6"><b class="dash-skeleton" data-k="trades">—</b><span data-k="trades-sub">trades reported</span></div>
+  <div class="mp-stat" style="--c:#3A86FF"><b class="dash-skeleton" data-k="value">—</b><span>total value, as reported in dollar ranges</span></div>
+  <div class="mp-stat" style="--c:#E5175F"><b class="dash-skeleton" data-k="late">—</b><span data-k="late-sub">trades reported more than 30 days late</span></div>
+  <div class="mp-stat" style="--c:#7B2CBF"><b class="dash-skeleton" data-k="tagged">—</b><span>trades in companies on a human-rights watch list</span></div>
+</div>
+
+<section class="mp-sec" id="trades">
+  <h2>Who trades most</h2>
+  <p class="mp-lede">Members ranked by the number of trades they reported, or by the reported value. Members report each trade's value as a range (for example, $1,001–$15,000), so value is shown as the sum of the range: the low end to the high end. Open-ended ranges, such as "over $1,000,000," count at their low end.</p>
+  <div class="mp-controls">
+    <label>Trade year <select id="t-year"></select></label>
+    <label>Party <select id="t-party"><option value="">All</option><option>Democrat</option><option>Republican</option><option>Independent</option></select></label>
+    <label>Rank by <select id="t-sort"><option value="n">Number of trades</option><option value="lo">Reported value</option></select></label>
+  </div>
+  <p class="mp-legend"><span style="--c:#3A86FF">Democrat</span><span style="--c:#E5175F">Republican</span><span style="--c:#8AC926">Independent</span><span id="t-shade" hidden style="--c:#3A86FF66">lighter shade: from the low end up to the high end of the range</span></p>
+  <div class="mp-bars" id="t-bars"><div class="dash-skeleton" style="height:300px"></div></div>
+  <p class="mp-note">Click a name to see every trade in the search section. Owner can be the member, a spouse, a dependent child or a joint account.</p>
+</section>
+
+<section class="mp-sec" id="late">
+  <h2>Who files late</h2>
+  <p class="mp-lede">The STOCK Act (Stop Trading on Congressional Knowledge Act of 2012) requires members to report each trade within 30 days of learning about it, and no later than 45 days after the trade. A $200 late fee applies after a further 30-day grace period. "Filed" is the date the House Clerk received the report.</p>
+  <div class="mp-controls">
+    <label>Trade year <select id="l-year"></select></label>
+    <label>Show <select id="l-mode"><option value="n">Most late trades</option><option value="share">Highest share late (10+ trades)</option></select></label>
+  </div>
+  <p class="mp-legend"><span style="--c:#FFC300">late, within the 30-day grace period</span><span style="--c:#F57C00">31–365 days late</span><span style="--c:#E5175F">more than a year late</span></p>
+  <div class="mp-bars" id="l-bars"><div class="dash-skeleton" style="height:300px"></div></div>
+  <details class="mp-more">
+    <summary>Missing or impossible information, by member</summary>
+    <p class="mp-note">Information each filer was required to give but didn't (a trade date, notification date, amount or type), or gave in a form that can't be right, such as a trade dated in the year 3031.</p>
+    <div class="mp-table-wrap" style="margin-top:10px"><table class="mp-table" id="l-issues"></table></div>
+  </details>
+  <p class="mp-note">Amendments are not assessed, because their receipt date says nothing about when the original was filed. When a filer's notification date is missing or impossible, only the 45-day rule is used.</p>
+</section>
+
+<section class="mp-sec" id="tags">
+  <h2>Trades in companies on watch lists</h2>
+  <p class="mp-lede">Trades in companies named on published lists of firms tied to weapons, surveillance, or Israeli settlements and occupation. Matches are made by U.S. stock ticker. A "parent" match means the member traded the parent company of a listed subsidiary.</p>
+  <div class="mp-chips" id="g-chips"></div>
+  <p class="mp-note" id="g-desc"></p>
+  <div class="mp-two" style="margin-top:14px">
+    <div><h3>Most-traded listed companies</h3><div class="mp-bars" id="g-companies"></div></div>
+    <div><h3>Members with the most trades in them</h3><div class="mp-bars" id="g-members"></div></div>
+  </div>
+  <p class="mp-note">Each list's publisher decides what it covers; inclusion here only means the company appears on that list. Trades without a ticker, which includes many paper filings, are not matched, so these counts are a floor.</p>
+</section>
+
+<section class="mp-sec" id="search">
+  <h2>Search every trade</h2>
+  <p class="mp-lede">Type a member's name, a ticker (like NVDA) or part of a company name.</p>
+  <div class="mp-controls">
+    <input type="search" id="s-q" placeholder="e.g. Pelosi, MSFT, Lockheed" aria-label="Search trades">
+    <label>Type <select id="s-tx"><option value="">Any</option><option value="P">Purchase</option><option value="S">Sale</option><option value="E">Exchange</option></select></label>
+    <label><input type="checkbox" id="s-late"> Late only</label>
+    <span class="mp-val" id="s-count"></span>
+  </div>
+  <div class="mp-table-wrap"><table class="mp-table" id="s-table"></table></div>
+</section>
+
+<section class="mp-sec" id="data">
+  <h2>Download the data</h2>
+  <div class="mp-notice">
+    <b>Permitted use.</b> These records come from reports filed under the Ethics in Government Act of 1978. Under <a href="https://www.law.cornell.edu/uscode/text/5/13107">5 U.S.C. § 13107(c)</a>, it is unlawful to use them:
+    <ul>
+      <li>for any unlawful purpose;</li>
+      <li>for any commercial purpose, other than by news and communications media for dissemination to the general public;</li>
+      <li>to determine or establish the credit rating of any individual; or</li>
+      <li>directly or indirectly, to solicit money for any political, charitable or other purpose.</li>
+    </ul>
+    These limits apply to anyone who downloads or reuses this data.
+  </div>
+  <div class="mp-dl">
+    <a href="data/trades.csv" download><b>trades.csv</b><span>One row per trade, with timeliness</span></a>
+    <a href="data/members.csv" download><b>members.csv</b><span>Name, party, state and district</span></a>
+    <a href="data/filings.csv" download><b>filings.csv</b><span>Filed date and the Clerk's PDF link</span></a>
+    <a href="data/tag_hits.csv" download><b>tag_hits.csv</b><span>Trades matched to watch-list companies</span></a>
+    <a href="data/tag_lists.csv" download><b>tag_lists.csv</b><span>The lists and their sources</span></a>
+  </div>
+  <p class="mp-note"><b>Sources:</b> House Clerk financial disclosure reports and yearly indexes; member data from the unitedstates/congress-legislators project; watch lists from their publishers (see tag_lists.csv). Paper filings were transcribed by hand from the scans, and uncertain readings are marked in the repository. Senate filings are not included yet. <span id="built"></span></p>
+</section>
+
+<footer class="str-foot">Show the Receipts: public records, made readable. This page is free and non-commercial. Code and data: <a href="https://github.com/show-the-receipts/money-in-politics">github.com/show-the-receipts/money-in-politics</a>. Spot an error? <a href="https://github.com/show-the-receipts/money-in-politics/issues">Open an issue</a>.</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

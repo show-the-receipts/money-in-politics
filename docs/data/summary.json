@@ -1,0 +1,15 @@
+{
+ "built": "2026-12-06",
+ "trades": 43401,
+ "members": 260,
+ "filings": 3424,
+ "scanned_trades": 8816,
+ "first_trade": "2015-05-08",
+ "last_trade": "2026-11-12",
+ "assessed": 42901,
+ "late_past_grace": 4338,
+ "late_any": 8879,
+ "tagged_trades": 3579,
+ "value_low": 1442205942,
+ "value_high": 4481567990
+}
