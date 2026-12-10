@@ -2,7 +2,7 @@
 
 Part of [Show the Receipts](https://github.com/show-the-receipts). A free, public resource showing what members of Congress own and trade in stocks. Every number links back to the official filing it came from.
 
-**Dashboard:** https://show-the-receipts.github.io/money-in-politics/ (who trades most, who files late, trades in companies on watch lists, and a search of every trade).
+**Dashboard:** https://show-the-receipts.github.io/money-in-politics/ (who trades most, who files late, trades in tagged companies, including human-rights watch lists and a Healthcare profit tag for the large health insurers, and a search of every trade).
 
 Version 1 covers the stock holdings and trades of members of Congress. FEC campaign contributions and Senate lobbying data come later, linked by each member's bioguide ID.
 
@@ -90,7 +90,7 @@ python3 scripts/build_site_data.py data/processed money-in-politics/data/tags do
 `build_site_data.py` writes `docs/data/`: `trades.csv` (one row per trade, e-filed and scanned, with timeliness), `members.csv`, `filings.csv` (with the Clerk's PDF link), `tag_lists.csv`, `tag_hits.csv` and `summary.json`.
 
 - Value is shown as the sum of each trade's reported range. Open-ended ranges ("over $1,000,000", column K) count at their low end.
-- Watch-list matches use the U.S. ticker only. A trade in the listed parent of a tagged subsidiary is a `parent` match, kept separate from `direct` matches. Most paper filings have no ticker, so they aren't matched yet.
+- Tag matches use the U.S. ticker only. The `healthcare_profit` tag covers UnitedHealth Group, CVS Health, The Cigna Group, Elevance Health (including its old ticker ANTM), Humana, Centene and Molina Healthcare; it is counted separately from the human-rights watch lists in `summary.json` (`healthcare_trades`). A trade in the listed parent of a tagged subsidiary is a `parent` match, kept separate from `direct` matches. Most paper filings have no ticker, so they aren't matched yet.
 - To preview locally: `cd docs && python3 -m http.server`, then open http://localhost:8000.
 
 ## Data sources

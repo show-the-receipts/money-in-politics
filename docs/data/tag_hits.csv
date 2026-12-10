@@ -8184,6 +8184,414 @@ id,tag,match,company
 9116292-8,whoprofits,direct,Microsoft
 9116292-9,bds_occupation,direct,Meta Platforms
 9116292-10,bds_occupation,direct,NVIDIA
+20035562-42,healthcare_profit,direct,UnitedHealth Group
+20035588-23,healthcare_profit,direct,UnitedHealth Group
+20035491-93,healthcare_profit,direct,UnitedHealth Group
+20035204-24,healthcare_profit,direct,UnitedHealth Group
+20034998-31,healthcare_profit,direct,UnitedHealth Group
+20034954-13,healthcare_profit,direct,UnitedHealth Group
+20034954-14,healthcare_profit,direct,UnitedHealth Group
+20034928-9,healthcare_profit,direct,UnitedHealth Group
+20034479-10,healthcare_profit,direct,UnitedHealth Group
+20034479-11,healthcare_profit,direct,UnitedHealth Group
+20034500-86,healthcare_profit,direct,UnitedHealth Group
+20034274-45,healthcare_profit,direct,The Cigna Group
+20034274-46,healthcare_profit,direct,The Cigna Group
+20033648-16,healthcare_profit,direct,UnitedHealth Group
+20033648-17,healthcare_profit,direct,UnitedHealth Group
+20034285-118,healthcare_profit,direct,The Cigna Group
+20034285-128,healthcare_profit,direct,UnitedHealth Group
+20034106-14,healthcare_profit,direct,Humana
+20034144-77,healthcare_profit,direct,UnitedHealth Group
+20034130-15,healthcare_profit,direct,UnitedHealth Group
+20033829-1,healthcare_profit,direct,UnitedHealth Group
+20033762-107,healthcare_profit,direct,The Cigna Group
+20033762-113,healthcare_profit,direct,UnitedHealth Group
+20033789-55,healthcare_profit,direct,The Cigna Group
+20033789-58,healthcare_profit,direct,UnitedHealth Group
+20033667-4,healthcare_profit,direct,CVS Health
+20034556-2,healthcare_profit,direct,CVS Health
+20033611-55,healthcare_profit,direct,The Cigna Group
+20033611-58,healthcare_profit,direct,UnitedHealth Group
+20033619-107,healthcare_profit,direct,Molina Healthcare
+20033619-157,healthcare_profit,direct,The Cigna Group
+20033619-164,healthcare_profit,direct,UnitedHealth Group
+20033619-74,healthcare_profit,direct,Humana
+20033610-24,healthcare_profit,direct,UnitedHealth Group
+20033446-124,healthcare_profit,direct,CVS Health
+20033446-224,healthcare_profit,direct,Humana
+20033446-441,healthcare_profit,direct,UnitedHealth Group
+20033446-125,healthcare_profit,direct,CVS Health
+20033446-126,healthcare_profit,direct,CVS Health
+20033446-222,healthcare_profit,direct,Humana
+20033446-223,healthcare_profit,direct,Humana
+20033446-442,healthcare_profit,direct,UnitedHealth Group
+20033446-443,healthcare_profit,direct,UnitedHealth Group
+20033455-112,healthcare_profit,direct,UnitedHealth Group
+20032129-51,healthcare_profit,direct,Humana
+20032242-17,healthcare_profit,direct,The Cigna Group
+20032211-139,healthcare_profit,direct,The Cigna Group
+20032211-153,healthcare_profit,direct,UnitedHealth Group
+20032211-43,healthcare_profit,direct,CVS Health
+20035035-66,healthcare_profit,direct,The Cigna Group
+20035035-67,healthcare_profit,direct,The Cigna Group
+20032255-4,healthcare_profit,direct,UnitedHealth Group
+20032248-63,healthcare_profit,direct,UnitedHealth Group
+20032234-11,healthcare_profit,direct,Molina Healthcare
+20032234-12,healthcare_profit,direct,Molina Healthcare
+20030996-12,healthcare_profit,direct,UnitedHealth Group
+20031020-3,healthcare_profit,direct,Centene
+20031020-19,healthcare_profit,direct,UnitedHealth Group
+20032066-54,healthcare_profit,direct,The Cigna Group
+20032066-57,healthcare_profit,direct,UnitedHealth Group
+20030932-131,healthcare_profit,direct,UnitedHealth Group
+20030932-46,healthcare_profit,direct,Elevance Health
+20030868-7,healthcare_profit,direct,CVS Health
+20030977-52,healthcare_profit,direct,Centene
+20030977-89,healthcare_profit,direct,Humana
+20031020-18,healthcare_profit,direct,UnitedHealth Group
+20031020-2,healthcare_profit,direct,Centene
+20031020-1,healthcare_profit,direct,Centene
+20031022-14,healthcare_profit,direct,Centene
+20031022-19,healthcare_profit,direct,Elevance Health
+20031022-25,healthcare_profit,direct,Humana
+20031022-38,healthcare_profit,direct,Molina Healthcare
+20031022-56,healthcare_profit,direct,The Cigna Group
+20031022-59,healthcare_profit,direct,UnitedHealth Group
+20030924-3,healthcare_profit,direct,UnitedHealth Group
+20031020-17,healthcare_profit,direct,UnitedHealth Group
+20030824-6,healthcare_profit,direct,Centene
+20030824-5,healthcare_profit,direct,Centene
+20030909-14,healthcare_profit,direct,UnitedHealth Group
+20030824-4,healthcare_profit,direct,Centene
+20030824-19,healthcare_profit,direct,UnitedHealth Group
+20030824-3,healthcare_profit,direct,Centene
+20030824-2,healthcare_profit,direct,Centene
+20030824-20,healthcare_profit,direct,UnitedHealth Group
+20030824-1,healthcare_profit,direct,Centene
+20030891-226,healthcare_profit,direct,Elevance Health
+20030891-225,healthcare_profit,direct,Elevance Health
+20030891-334,healthcare_profit,direct,Humana
+20030891-669,healthcare_profit,direct,UnitedHealth Group
+20030891-668,healthcare_profit,direct,UnitedHealth Group
+20030461-16,healthcare_profit,direct,Humana
+20030461-28,healthcare_profit,direct,Molina Healthcare
+20030461-4,healthcare_profit,direct,Centene
+20030461-45,healthcare_profit,direct,UnitedHealth Group
+20030461-8,healthcare_profit,direct,Elevance Health
+20030977-183,healthcare_profit,direct,UnitedHealth Group
+20030389-20,healthcare_profit,direct,UnitedHealth Group
+20030433-14,healthcare_profit,direct,CVS Health
+20030433-16,healthcare_profit,direct,Elevance Health
+20030433-40,healthcare_profit,direct,UnitedHealth Group
+20030455-3,healthcare_profit,direct,The Cigna Group
+20030455-4,healthcare_profit,direct,The Cigna Group
+20030455-5,healthcare_profit,direct,UnitedHealth Group
+20030455-6,healthcare_profit,direct,UnitedHealth Group
+20030455-7,healthcare_profit,direct,UnitedHealth Group
+20030482-22,healthcare_profit,direct,Humana
+20030482-30,healthcare_profit,direct,Molina Healthcare
+20030482-8,healthcare_profit,direct,Centene
+20030389-19,healthcare_profit,direct,UnitedHealth Group
+20030402-7,healthcare_profit,direct,UnitedHealth Group
+20030402-8,healthcare_profit,direct,UnitedHealth Group
+20030387-118,healthcare_profit,direct,Elevance Health
+20030387-261,healthcare_profit,direct,The Cigna Group
+20030387-60,healthcare_profit,direct,Centene
+20030387-97,healthcare_profit,direct,CVS Health
+20030387-274,healthcare_profit,direct,UnitedHealth Group
+20032070-214,healthcare_profit,direct,UnitedHealth Group
+20030288-12,healthcare_profit,direct,Centene
+20030288-18,healthcare_profit,direct,Elevance Health
+20030288-21,healthcare_profit,direct,Humana
+20030288-31,healthcare_profit,direct,Molina Healthcare
+20030288-42,healthcare_profit,direct,UnitedHealth Group
+20032070-213,healthcare_profit,direct,UnitedHealth Group
+20030977-172,healthcare_profit,direct,The Cigna Group
+20030977-184,healthcare_profit,direct,UnitedHealth Group
+20030332-100,healthcare_profit,direct,UnitedHealth Group
+20032070-215,healthcare_profit,direct,UnitedHealth Group
+20030977-51,healthcare_profit,direct,Centene
+20030292-16,healthcare_profit,direct,Elevance Health
+20030292-49,healthcare_profit,direct,UnitedHealth Group
+20016861-1,healthcare_profit,direct,UnitedHealth Group
+20030291-115,healthcare_profit,direct,UnitedHealth Group
+20030291-21,healthcare_profit,direct,Centene
+20030231-132,healthcare_profit,direct,UnitedHealth Group
+20030296-133,healthcare_profit,direct,UnitedHealth Group
+20030296-33,healthcare_profit,direct,CVS Health
+20029026-35,healthcare_profit,direct,UnitedHealth Group
+20029026-9,healthcare_profit,direct,Centene
+20029038-102,healthcare_profit,direct,UnitedHealth Group
+20029084-40,healthcare_profit,direct,UnitedHealth Group
+20029064-16,healthcare_profit,direct,The Cigna Group
+20029079-4,healthcare_profit,direct,Elevance Health
+20029079-5,healthcare_profit,direct,Elevance Health
+20029079-6,healthcare_profit,direct,Elevance Health
+20029038-30,healthcare_profit,direct,Centene
+20029064-15,healthcare_profit,direct,The Cigna Group
+20030146-105,healthcare_profit,direct,UnitedHealth Group
+20027891-15,healthcare_profit,direct,Humana
+20027891-25,healthcare_profit,direct,UnitedHealth Group
+20029034-105,healthcare_profit,direct,UnitedHealth Group
+20029034-27,healthcare_profit,direct,CVS Health
+20029034-45,healthcare_profit,direct,Humana
+20029034-95,healthcare_profit,direct,The Cigna Group
+20027879-19,healthcare_profit,direct,Elevance Health
+20027879-60,healthcare_profit,direct,The Cigna Group
+20027879-65,healthcare_profit,direct,UnitedHealth Group
+20026706-1,healthcare_profit,direct,CVS Health
+20026726-12,healthcare_profit,direct,CVS Health
+20026726-47,healthcare_profit,direct,The Cigna Group
+20026726-51,healthcare_profit,direct,UnitedHealth Group
+20032070-216,healthcare_profit,direct,UnitedHealth Group
+20026762-12,healthcare_profit,direct,CVS Health
+20026762-46,healthcare_profit,direct,The Cigna Group
+20024346-118,healthcare_profit,direct,The Cigna Group
+20024346-122,healthcare_profit,direct,UnitedHealth Group
+20024346-54,healthcare_profit,direct,Elevance Health
+20024346-85,healthcare_profit,direct,Molina Healthcare
+20032070-79,healthcare_profit,direct,Elevance Health
+20026587-7,healthcare_profit,direct,UnitedHealth Group
+20026346-15,healthcare_profit,direct,Elevance Health
+20032070-195,healthcare_profit,direct,The Cigna Group
+20032070-212,healthcare_profit,direct,UnitedHealth Group
+20032070-53,healthcare_profit,direct,Centene
+20032070-70,healthcare_profit,direct,CVS Health
+20032070-78,healthcare_profit,direct,Elevance Health
+20026202-3,healthcare_profit,direct,CVS Health
+20030977-173,healthcare_profit,direct,The Cigna Group
+20030977-185,healthcare_profit,direct,UnitedHealth Group
+20030930-120,healthcare_profit,direct,UnitedHealth Group
+20025799-115,healthcare_profit,direct,UnitedHealth Group
+20025799-49,healthcare_profit,direct,Elevance Health
+20025799-59,healthcare_profit,direct,Humana
+20030494-32,healthcare_profit,direct,UnitedHealth Group
+20024672-17,healthcare_profit,direct,Elevance Health
+20025679-21,healthcare_profit,direct,Centene
+20025679-22,healthcare_profit,direct,Centene
+20024672-18,healthcare_profit,direct,Elevance Health
+20025403-1,healthcare_profit,direct,CVS Health
+20025473-15,healthcare_profit,direct,UnitedHealth Group
+20025119-6,healthcare_profit,direct,CVS Health
+20025280-8,healthcare_profit,direct,UnitedHealth Group
+20024917-10,healthcare_profit,direct,Elevance Health
+20024869-14,healthcare_profit,direct,UnitedHealth Group
+20025712-22,healthcare_profit,direct,Elevance Health
+20025712-76,healthcare_profit,direct,UnitedHealth Group
+20024672-16,healthcare_profit,direct,Elevance Health
+20025712-23,healthcare_profit,direct,Elevance Health
+20024305-15,healthcare_profit,direct,UnitedHealth Group
+20024152-25,healthcare_profit,direct,Elevance Health
+20024152-54,healthcare_profit,direct,UnitedHealth Group
+20025719-58,healthcare_profit,direct,Elevance Health
+20025719-135,healthcare_profit,direct,UnitedHealth Group
+20025719-57,healthcare_profit,direct,Elevance Health
+20025719-68,healthcare_profit,direct,Humana
+20023892-174,healthcare_profit,direct,UnitedHealth Group
+20023892-69,healthcare_profit,direct,Elevance Health
+20023861-15,healthcare_profit,direct,UnitedHealth Group
+20023892-173,healthcare_profit,direct,UnitedHealth Group
+20023892-68,healthcare_profit,direct,Elevance Health
+20023848-16,healthcare_profit,direct,UnitedHealth Group
+20023847-22,healthcare_profit,direct,UnitedHealth Group
+20023816-93,healthcare_profit,direct,The Cigna Group
+20023382-4,healthcare_profit,direct,The Cigna Group
+20025712-75,healthcare_profit,direct,UnitedHealth Group
+20023404-298,healthcare_profit,direct,Molina Healthcare
+20023404-513,healthcare_profit,direct,UnitedHealth Group
+20023404-86,healthcare_profit,direct,Centene
+20023345-3,healthcare_profit,direct,Elevance Health
+20023303-17,healthcare_profit,direct,UnitedHealth Group
+20023246-2,healthcare_profit,direct,CVS Health
+20023444-11,healthcare_profit,direct,UnitedHealth Group
+20023218-1,healthcare_profit,direct,Centene
+20023218-3,healthcare_profit,direct,Molina Healthcare
+20023143-1,healthcare_profit,direct,CVS Health
+20023194-18,healthcare_profit,direct,The Cigna Group
+20023083-35,healthcare_profit,direct,CVS Health
+20023083-90,healthcare_profit,direct,UnitedHealth Group
+20023083-89,healthcare_profit,direct,UnitedHealth Group
+20022978-16,healthcare_profit,direct,Centene
+20022978-17,healthcare_profit,direct,Centene
+20022721-6,healthcare_profit,direct,Elevance Health
+20022948-116,healthcare_profit,direct,Molina Healthcare
+20022948-30,healthcare_profit,direct,Centene
+20022948-49,healthcare_profit,direct,CVS Health
+20022805-11,healthcare_profit,direct,The Cigna Group
+20022699-15,healthcare_profit,direct,UnitedHealth Group
+20030699-31,healthcare_profit,direct,UnitedHealth Group
+20022653-250,healthcare_profit,direct,UnitedHealth Group
+20022653-48,healthcare_profit,direct,Centene
+20022653-68,healthcare_profit,direct,CVS Health
+20022795-9,healthcare_profit,direct,UnitedHealth Group
+20022541-5,healthcare_profit,direct,The Cigna Group
+20022561-16,healthcare_profit,direct,UnitedHealth Group
+20022530-18,healthcare_profit,direct,UnitedHealth Group
+20022531-57,healthcare_profit,direct,UnitedHealth Group
+20022407-131,healthcare_profit,direct,UnitedHealth Group
+20022407-26,healthcare_profit,direct,Centene
+20022407-36,healthcare_profit,direct,CVS Health
+20022412-87,healthcare_profit,direct,UnitedHealth Group
+20022412-88,healthcare_profit,direct,UnitedHealth Group
+20000807-10,healthcare_profit,direct,Elevance Health
+20022437-3,healthcare_profit,direct,Elevance Health
+20022249-3,healthcare_profit,direct,Elevance Health
+20022249-7,healthcare_profit,direct,UnitedHealth Group
+20022285-23,healthcare_profit,direct,UnitedHealth Group
+20021165-56,healthcare_profit,direct,CVS Health
+20022098-13,healthcare_profit,direct,UnitedHealth Group
+20022017-2,healthcare_profit,direct,The Cigna Group
+20021938-52,healthcare_profit,direct,UnitedHealth Group
+20021821-27,healthcare_profit,direct,UnitedHealth Group
+20021808-3,healthcare_profit,direct,Centene
+20021800-4,healthcare_profit,direct,Centene
+20021828-13,healthcare_profit,direct,UnitedHealth Group
+20021676-30,healthcare_profit,direct,UnitedHealth Group
+20021695-76,healthcare_profit,direct,UnitedHealth Group
+20023020-56,healthcare_profit,direct,UnitedHealth Group
+20021563-27,healthcare_profit,direct,UnitedHealth Group
+20021470-57,healthcare_profit,direct,Centene
+20021470-58,healthcare_profit,direct,Centene
+20021470-59,healthcare_profit,direct,Centene
+20021563-26,healthcare_profit,direct,UnitedHealth Group
+20021470-186,healthcare_profit,direct,UnitedHealth Group
+20021470-74,healthcare_profit,direct,CVS Health
+20021454-4,healthcare_profit,direct,UnitedHealth Group
+20021351-34,healthcare_profit,direct,UnitedHealth Group
+20021351-33,healthcare_profit,direct,UnitedHealth Group
+20021233-2,healthcare_profit,direct,The Cigna Group
+20020789-19,healthcare_profit,direct,UnitedHealth Group
+20020828-19,healthcare_profit,direct,CVS Health
+20020675-16,healthcare_profit,direct,Centene
+20020679-2,healthcare_profit,direct,Elevance Health
+20023444-2,healthcare_profit,direct,Elevance Health
+20020354-15,healthcare_profit,direct,CVS Health
+20020354-45,healthcare_profit,direct,UnitedHealth Group
+20020675-15,healthcare_profit,direct,Centene
+20020133-1,healthcare_profit,direct,Elevance Health
+20020251-15,healthcare_profit,direct,CVS Health
+20000807-28,healthcare_profit,direct,UnitedHealth Group
+20020158-3,healthcare_profit,direct,Elevance Health
+20020047-5,healthcare_profit,direct,CVS Health
+20020202-17,healthcare_profit,direct,UnitedHealth Group
+20019995-2,healthcare_profit,direct,The Cigna Group
+20019847-1,healthcare_profit,direct,CVS Health
+20021165-57,healthcare_profit,direct,CVS Health
+20019850-10,healthcare_profit,direct,CVS Health
+20019748-4,healthcare_profit,direct,CVS Health
+20019748-3,healthcare_profit,direct,The Cigna Group
+20021165-39,healthcare_profit,direct,The Cigna Group
+20019594-30,healthcare_profit,direct,UnitedHealth Group
+20019506-22,healthcare_profit,direct,UnitedHealth Group
+20019592-59,healthcare_profit,direct,UnitedHealth Group
+20019594-29,healthcare_profit,direct,UnitedHealth Group
+20019458-14,healthcare_profit,direct,CVS Health
+20019458-13,healthcare_profit,direct,CVS Health
+20019458-31,healthcare_profit,direct,UnitedHealth Group
+20019458-32,healthcare_profit,direct,UnitedHealth Group
+20019228-10,healthcare_profit,direct,UnitedHealth Group
+20000807-8,healthcare_profit,direct,CVS Health
+20019020-5,healthcare_profit,direct,Elevance Health
+20018944-1,healthcare_profit,direct,The Cigna Group
+20019379-140,healthcare_profit,direct,CVS Health
+20019379-98,healthcare_profit,direct,The Cigna Group
+20021165-38,healthcare_profit,direct,The Cigna Group
+20021165-58,healthcare_profit,direct,CVS Health
+20018866-16,healthcare_profit,direct,Centene
+20019379-137,healthcare_profit,direct,CVS Health
+20018693-8,healthcare_profit,direct,Centene
+20018760-78,healthcare_profit,direct,UnitedHealth Group
+20020983-106,healthcare_profit,direct,UnitedHealth Group
+20019379-139,healthcare_profit,direct,CVS Health
+20018720-3,healthcare_profit,direct,Elevance Health
+20018760-79,healthcare_profit,direct,UnitedHealth Group
+20018760-80,healthcare_profit,direct,UnitedHealth Group
+20019379-138,healthcare_profit,direct,CVS Health
+20020983-107,healthcare_profit,direct,UnitedHealth Group
+20018465-22,healthcare_profit,direct,CVS Health
+20018465-52,healthcare_profit,direct,UnitedHealth Group
+20018329-18,healthcare_profit,direct,Centene
+20018311-186,healthcare_profit,direct,UnitedHealth Group
+20018311-24,healthcare_profit,direct,Elevance Health
+20018311-48,healthcare_profit,direct,The Cigna Group
+20022151-2,healthcare_profit,direct,Centene
+20018188-27,healthcare_profit,direct,Humana
+20018224-1,healthcare_profit,direct,The Cigna Group
+20018138-11,healthcare_profit,direct,Centene
+20018138-12,healthcare_profit,direct,Centene
+20018205-29,healthcare_profit,direct,UnitedHealth Group
+20018035-1,healthcare_profit,direct,CVS Health
+20017819-16,healthcare_profit,direct,UnitedHealth Group
+20017660-11,healthcare_profit,direct,Centene
+20017748-57,healthcare_profit,direct,UnitedHealth Group
+20017691-12,healthcare_profit,direct,Humana
+20017790-51,healthcare_profit,direct,UnitedHealth Group
+20017790-52,healthcare_profit,direct,UnitedHealth Group
+20017660-10,healthcare_profit,direct,Centene
+20017711-2,healthcare_profit,direct,Elevance Health
+20017505-13,healthcare_profit,direct,CVS Health
+20017620-22,healthcare_profit,direct,UnitedHealth Group
+20017274-4,healthcare_profit,direct,Elevance Health
+20017260-7,healthcare_profit,direct,Elevance Health
+20017362-12,healthcare_profit,direct,CVS Health
+20017058-51,healthcare_profit,direct,UnitedHealth Group
+20018052-3,healthcare_profit,direct,CVS Health
+20016759-41,healthcare_profit,direct,UnitedHealth Group
+20016759-40,healthcare_profit,direct,UnitedHealth Group
+20016759-44,healthcare_profit,direct,UnitedHealth Group
+20016759-43,healthcare_profit,direct,UnitedHealth Group
+20016759-42,healthcare_profit,direct,UnitedHealth Group
+20016707-3,healthcare_profit,direct,CVS Health
+20016686-66,healthcare_profit,direct,UnitedHealth Group
+20016540-48,healthcare_profit,direct,UnitedHealth Group
+20016540-8,healthcare_profit,direct,Elevance Health
+20016567-17,healthcare_profit,direct,Centene
+20016572-43,healthcare_profit,direct,UnitedHealth Group
+20016555-17,healthcare_profit,direct,Centene
+20016555-18,healthcare_profit,direct,Centene
+20016299-11,healthcare_profit,direct,Elevance Health
+20016299-63,healthcare_profit,direct,UnitedHealth Group
+20016193-6,healthcare_profit,direct,Centene
+20016342-25,healthcare_profit,direct,UnitedHealth Group
+20016342-5,healthcare_profit,direct,Elevance Health
+20016393-56,healthcare_profit,direct,UnitedHealth Group
+20016402-17,healthcare_profit,direct,Elevance Health
+20016402-198,healthcare_profit,direct,UnitedHealth Group
+20016402-47,healthcare_profit,direct,The Cigna Group
+20016402-99,healthcare_profit,direct,Humana
+20016369-12,healthcare_profit,direct,UnitedHealth Group
+20019379-136,healthcare_profit,direct,CVS Health
+20016323-105,healthcare_profit,direct,UnitedHealth Group
+20016323-34,healthcare_profit,direct,CVS Health
+20016196-77,healthcare_profit,direct,UnitedHealth Group
+20014952-2,healthcare_profit,direct,CVS Health
+20015036-10,healthcare_profit,direct,CVS Health
+20015036-3,healthcare_profit,direct,Elevance Health
+20016099-72,healthcare_profit,direct,UnitedHealth Group
+20019379-92,healthcare_profit,direct,The Cigna Group
+20014938-4,healthcare_profit,direct,CVS Health
+20014943-9,healthcare_profit,direct,UnitedHealth Group
+20017036-5,healthcare_profit,direct,Elevance Health
+20013832-39,healthcare_profit,direct,UnitedHealth Group
+20013919-32,healthcare_profit,direct,UnitedHealth Group
+20014965-1,healthcare_profit,direct,The Cigna Group
+20013884-2,healthcare_profit,direct,CVS Health
+20012366-3,healthcare_profit,direct,CVS Health
+20019379-97,healthcare_profit,direct,The Cigna Group
+20021165-42,healthcare_profit,direct,The Cigna Group
+20021165-40,healthcare_profit,direct,The Cigna Group
+20019530-142,healthcare_profit,direct,UnitedHealth Group
+20021165-41,healthcare_profit,direct,The Cigna Group
+20016481-522,healthcare_profit,direct,UnitedHealth Group
+20019379-95,healthcare_profit,direct,The Cigna Group
+20019379-96,healthcare_profit,direct,The Cigna Group
+20017172-4,healthcare_profit,direct,CVS Health
+20016481-520,healthcare_profit,direct,UnitedHealth Group
+20016481-521,healthcare_profit,direct,UnitedHealth Group
+20019379-94,healthcare_profit,direct,The Cigna Group
+20019379-93,healthcare_profit,direct,The Cigna Group
+20023082-133,healthcare_profit,direct,The Cigna Group
 20013859-7,whoprofits,parent,Booking.com
 20015007-9,whoprofits,parent,Booking.com
 20015014-4,whoprofits,parent,Booking.com

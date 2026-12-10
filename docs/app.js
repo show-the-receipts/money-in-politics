@@ -43,6 +43,7 @@
   document.querySelector('[data-k="late-sub"]').textContent =
     `trades reported more than 30 days past the deadline (${fmtN(summary.late_any)} late in all)`;
   setK('tagged', fmtN(summary.tagged_trades));
+  setK('healthcare', fmtN(summary.healthcare_trades || 0));
   $('#built').textContent = `Data built ${summary.built}; trades dated ${summary.first_trade} to ${summary.last_trade}.`;
 
   // ---- shared bar renderer ----

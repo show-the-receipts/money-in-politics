@@ -103,7 +103,9 @@ summary = {
     "assessed": int(len(assessed)),
     "late_past_grace": int(assessed.band.isin(["late", "year"]).sum()),
     "late_any": int(assessed.band.isin(["grace", "late", "year"]).sum()),
-    "tagged_trades": int(hits.id.nunique()),
+    # human-rights watch lists only; the healthcare-profit tag is counted on its own
+    "tagged_trades": int(hits[hits.tag != "healthcare_profit"].id.nunique()),
+    "healthcare_trades": int(hits[hits.tag == "healthcare_profit"].id.nunique()),
     "value_low": int(t.lo.sum()),
     "value_high": int(t.hi.sum()),
 }

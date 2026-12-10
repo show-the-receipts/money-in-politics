@@ -926,3 +926,10 @@ dbio,Villar International,public,VILR,TASE,,,,Israel,,,IL0004160169,https://dont
 dbio,Vinci / SEMI,public,DG,Paris,,,,France,,Vinci bought SEMI (Spain) in Dec 2021; involvement is through SEMI,FR0000125486,https://dontbuyintooccupation.org/,
 dbio,Volvo Group,public,VOLV B,Stockholm,,,,Sweden,,,,https://dontbuyintooccupation.org/,
 dbio,WSP Global,public,WSP,TSX,,,,Canada,,,CA92938W2022,https://dontbuyintooccupation.org/,
+healthcare_profit,UnitedHealth Group,public,UNH,NYSE,UNH,,Publicly Traded,United States,"Health insurance (UnitedHealthcare); Optum Rx, Optum Health, Optum Insight",,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
+healthcare_profit,CVS Health,public,CVS,NYSE,CVS,,Publicly Traded,United States,Health insurance (Aetna); CVS Caremark; CVS Pharmacy; Oak Street Health,,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
+healthcare_profit,The Cigna Group,public,CI,NYSE,CI,,Publicly Traded,United States,Health insurance (Cigna Healthcare); Express Scripts; Accredo,,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
+healthcare_profit,Elevance Health,public,ELV,NYSE,ELV;ANTM,,Publicly Traded,United States,Health insurance (Anthem Blue Cross plans); CarelonRx; Carelon Services,Ticker was ANTM before June 2022,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
+healthcare_profit,Humana,public,HUM,NYSE,HUM,,Publicly Traded,United States,"Health insurance (Humana); CenterWell clinics, pharmacy and home health",,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
+healthcare_profit,Centene,public,CNC,NYSE,CNC,,Publicly Traded,United States,"Health insurance (Meridian, Ambetter, WellCare)",,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
+healthcare_profit,Molina Healthcare,public,MOH,NYSE,MOH,,Publicly Traded,United States,"Health insurance (Medicaid, Medicare and Marketplace plans)",,,https://www.sec.gov/edgar/search/,Company annual report (Form 10-K)
