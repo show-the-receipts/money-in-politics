@@ -35,3 +35,7 @@ a { color: #3A86FF; }
 .dash-skeleton { position: relative; min-height: 1.2em; min-width: 3ch; color: transparent !important; background: linear-gradient(90deg, var(--color-border-line), var(--color-panel), var(--color-border-line)); background-size: 200% 100%; border-radius: 6px; }
 @media (prefers-reduced-motion: no-preference) { .dash-skeleton { animation: str-shimmer 1.4s infinite linear; } }
 @keyframes str-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+/* Small decorative graphic in a page's title banner (same idea as the Ballroom page's rings). */
+.str-hero-art { position: absolute; right: -28px; bottom: -34px; width: 250px; height: 250px; pointer-events: none; }
+@media (max-width: 640px) { .str-hero-art { display: none; } }
